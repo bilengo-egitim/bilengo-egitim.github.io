@@ -1,0 +1,23 @@
+/* Narvelo Bisiklet Atölyesi · eğitim amaçlı örnek site */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #22252d; background: #f5f3ef; line-height: 1.6; }
+a { color: #b8304f; }
+.ust { background: #fff; border-bottom: 1px solid #e3ded6; }
+.ust .ic, main, .alt .ic { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+.ust .ic { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
+.marka { font-weight: 700; font-size: 1.2rem; color: #22252d; text-decoration: none; }
+nav a { margin-left: 16px; text-decoration: none; color: #22252d; }
+nav a:hover { color: #b8304f; }
+main { padding-top: 28px; padding-bottom: 40px; }
+h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 12px; }
+h2 { font-size: 1.35rem; margin-top: 32px; }
+img { max-width: 100%; height: auto; border-radius: 8px; display: block; }
+.kartlar { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.kart { background: #fff; border: 1px solid #e3ded6; border-radius: 10px; padding: 16px 18px; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e3ded6; }
+.tarih { color: #5b606b; font-size: .95rem; }
+.uyari { background: #fff7e6; border-left: 4px solid #d97706; padding: 10px 14px; }
+.alt { background: #22252d; color: #e9e6e0; font-size: .95rem; }
+.alt .ic { padding-top: 18px; padding-bottom: 18px; }
+.alt a { color: #f3b6c4; }

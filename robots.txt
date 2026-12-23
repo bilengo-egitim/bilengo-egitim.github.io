@@ -1,0 +1,5 @@
+# Narvelo Bisiklet Atölyesi (eğitim amaçlı örnek site)
+User-agent: *
+Allow: /
+
+Sitemap: https://bilengo-egitim.github.io/sitemap_index.xml

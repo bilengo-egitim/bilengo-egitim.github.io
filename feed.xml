@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Narvelo Bisiklet Atölyesi · Blog</title>
+    <link>https://bilengo-egitim.github.io/blog/</link>
+    <atom:link href="https://bilengo-egitim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Bisiklet bakımı üzerine kısa rehberler. Eğitim amaçlı örnek site; gerçek bir işletme değildir.</description>
+    <language>tr</language>
+    <lastBuildDate>Sat, 12 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Kış aylarında bisiklet nasıl saklanır?</title>
+      <link>https://bilengo-egitim.github.io/blog/kis-saklama.html</link>
+      <guid isPermaLink="true">https://bilengo-egitim.github.io/blog/kis-saklama.html</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Bisikleti kışa hazırlamak için temizlik, yağlama, lastik basıncı ve saklama yeri önerileri. Eğitim amaçlı örnek blog yazısı.</description>
+      <content:encoded><![CDATA[<h1>Kış aylarında bisiklet nasıl saklanır?</h1>
+  <p class="tarih">12 Aralık 2026</p>
+  <img src="https://bilengo-egitim.github.io/gorseller/kis.jpg" alt="Kapalı bir depoda duvara asılmış bisiklet" width="960" height="600">
+  <p>Kışın birkaç ay kullanmayacağınız bisikleti kirli ve nemli bırakırsanız ilkbaharda paslı bir zincir ve sönmüş lastiklerle karşılaşırsınız. Saklamadan önce yarım saat ayırmak yeterlidir.</p>
+  <h2>Saklamadan önce</h2>
+  <p>Bisikleti yıkayıp kurulayın, zinciri yağlayın ve lastikleri aralığın üst değerine kadar şişirin. Varsa bataryayı çıkarıp oda sıcaklığında saklayın.</p>
+  <h2>Nerede saklamalı?</h2>
+  <p>Kuru ve kapalı bir yer en iyisidir. Balkonda saklıyorsanız nefes alan bir örtü kullanın; naylon örtü nemi içeride tutar.</p>
+  <h2>Ayda bir kontrol</h2>
+  <p>Ayda bir lastik basıncına bakın ve pedalı birkaç tur çevirin. İlkbaharda yola çıkmadan önce frenleri mutlaka deneyin.</p>
+  <p>Kış boyunca kapsamlı bakım için <a href="https://bilengo-egitim.github.io/kis-bakimi-kampanyasi.html">kış bakımı kampanyamıza</a> göz atın.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Doğru lastik basıncı nasıl bulunur?</title>
+      <link>https://bilengo-egitim.github.io/blog/lastik-basinci.html</link>
+      <guid isPermaLink="true">https://bilengo-egitim.github.io/blog/lastik-basinci.html</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Lastiğin yanağındaki basınç aralığını okumak, pompa göstergesini kullanmak ve basıncı yola göre ayarlamak. Eğitim amaçlı örnek blog yazısı.</description>
+      <content:encoded><![CDATA[<h1>Doğru lastik basıncı nasıl bulunur?</h1>
+  <p class="tarih">2 Aralık 2026</p>
+  <img src="https://bilengo-egitim.github.io/gorseller/lastik.jpg" width="960" height="600">
+  <p>Doğru basınç lastiğin yanağında yazar: üretici en düşük ve en yüksek değeri bar ya da PSI olarak verir. Bu aralığın dışına çıkmayın. Düşük basınç iç lastiğin patlamasına, yüksek basınç yol tutuşunun azalmasına yol açar.</p>
+  <h2>Hangi değeri seçmeliyim?</h2>
+  <p>Düzgün asfaltta aralığın üst yarısı, bozuk yolda ve yağmurda alt yarısı daha rahattır. Yük taşıyorsanız basıncı biraz artırın.</p>
+  <h2>Ne sıklıkla kontrol etmeliyim?</h2>
+  <p>Lastikler her gün biraz hava kaybeder. Haftada bir göstergeli pompayla ölçün; parmakla bastırarak tahmin etmek yanıltır.</p>
+  <p>Sık sık hava kaçıyorsa iç lastik ya da sübap arızalı olabilir. <a href="https://bilengo-egitim.github.io/hizmetler.html">Lastik değişimi</a> için atölyeye uğrayabilirsiniz.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bisiklet zinciri ne zaman temizlenir ve yağlanır?</title>
+      <link>https://bilengo-egitim.github.io/blog/zincir-bakimi.html</link>
+      <guid isPermaLink="true">https://bilengo-egitim.github.io/blog/zincir-bakimi.html</guid>
+      <pubDate>Wed, 18 Nov 2026 06:00:00 GMT</pubDate>
+      <description>Zincir temizliği ve yağlaması için basit bir takvim, gereken malzemeler ve en sık yapılan hatalar. Eğitim amaçlı örnek blog yazısı.</description>
+      <content:encoded><![CDATA[<h1>Bisiklet zinciri ne zaman temizlenir ve yağlanır?</h1>
+  <p class="tarih">18 Kasım 2026</p>
+  <img src="https://bilengo-egitim.github.io/gorseller/zincir.jpg" alt="Zinciri yeni yağlanmış bir şehir bisikleti" width="960" height="600">
+  <p>Kirli zincir vitesleri zorlaştırır, dişlileri aşındırır ve pedal çevirirken ses yapar. Şehirde her gün bisiklet kullanıyorsanız zinciri yaklaşık iki haftada bir silip yağlamak yeterlidir. Yağmurlu bir sürüşten sonra beklemeden kurulayın.</p>
+  <h2>Gereken malzemeler</h2>
+  <p>Temiz bir bez, zincir yağı ve eski bir diş fırçası. Mutfak yağı ya da genel amaçlı sprey kullanmayın; toz tutar ve zinciri daha çabuk kirletir.</p>
+  <h2>Adım adım</h2>
+  <p>Zinciri bezle tutup pedalı geriye çevirerek silin. Her baklaya bir damla yağ damlatın, pedalı birkaç tur çevirin ve fazla yağı bezle alın. Zincirin dışı kuru, içi yağlı kalmalı.</p>
+  <h2>En sık yapılan hata</h2>
+  <p>Çok fazla yağ kullanmak. Fazla yağ kumu ve tozu tutar, zincir macun gibi olur. Az yağ, düzenli bakım her zaman daha iyidir.</p>
+  <p>Zincir uzadıysa ya da paslandıysa değiştirmek gerekir. <a href="https://bilengo-egitim.github.io/hizmetler.html">Zincir değişimi</a> atölyede aynı gün yapılır.</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>
